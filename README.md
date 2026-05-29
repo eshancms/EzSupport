@@ -1,8 +1,9 @@
 # EzSupport — Support Ticket System
 
-A simple, role-based support ticket management system built for small to medium support teams.
+A simple, role-based, self-hosted support desk or support ticket management system for startups which can be used as a lightweight internal IT ticketing tool. It is a Modern open-source Zendesk alternative for a simple support portal for small to medium teams. 
 
 Tickets flow through departments, get assigned to agents, and carry priorities and due dates. Staff get a dashboard with real-time stats and charts. Customers get a clean portal to create and track their tickets.
+
 
 ## Tech Stack
 
